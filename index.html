@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LitoCell | Elite Technology</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+</head>
+<body>
+
+    <div class="cursor-light"></div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">LITO<span>CELL</span></div>
+            <ul class="nav-links">
+                <li><a href="#iphone">iPhone</a></li>
+                <li><a href="#samsung">Samsung</a></li>
+                <li><a href="#xiaomi">Xiaomi</a></li>
+            </ul>
+            <div class="cart-btn" onclick="toggleCart()">
+                <span class="icon">🛒</span>
+                <span id="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-bg-text">LITO</div>
+        <div class="hero-content">
+            <h1 class="reveal-top">LA EVOLUCIÓN<br>EN TUS <span>MANOS</span></h1>
+            <p class="reveal-bottom">Dispositivos exclusivos para quienes no aceptan menos que la perfección.</p>
+            <a href="#catalogo" class="btn-cta reveal-bottom">Explorar Élite</a>
+        </div>
+    </section>
+
+    <main class="container" id="catalogo">
+        
+        <div class="brand-header reveal-left" id="iphone">
+            <h2>Apple <span>Series</span></h2>
+            <img src="https://img.icons8.com/ios-filled/50/ffffff/mac-os.png" alt="Apple Logo">
+        </div>
+        
+        <div class="product-grid">
+            <div class="product-card reveal-rotate">
+                <div class="card-glow"></div>
+                <img src="https://images.unsplash.com/photo-1696446701796-da61225697cc?q=80&w=400" alt="iPhone 15 Pro Max">
+                <h3>iPhone 15 Pro Max</h3>
+                <div class="price-tag">$1,199.00</div>
+                <button class="btn-add" onclick="addToCart('iPhone 15 Pro Max')">Comprar Ahora</button>
+            </div>
+            <div class="product-card reveal-rotate">
+                <div class="card-glow"></div>
+                <img src="https://images.unsplash.com/photo-1695048133142-13c8ed7bc23f?q=80&w=400" alt="iPhone 15">
+                <h3>iPhone 15</h3>
+                <div class="price-tag">$799.00</div>
+                <button class="btn-add" onclick="addToCart('iPhone 15')">Comprar Ahora</button>
+            </div>
+            <div class="product-card reveal-rotate">
+                <div class="card-glow"></div>
+                <img src="https://images.unsplash.com/photo-1674296120590-dd389c922570?q=80&w=400" alt="iPhone 14 Pro">
+                <h3>iPhone 14 Pro</h3>
+                <div class="price-tag">$999.00</div>
+                <button class="btn-add" onclick="addToCart('iPhone 14 Pro')">Comprar Ahora</button>
+            </div>
+            <div class="product-card reveal-rotate">
+                <div class="card-glow"></div>
+                <img src="https://images.unsplash.com/photo-1616348436168-de43ad0db179?q=80&w=400" alt="iPhone 13">
+                <h3>iPhone 13</h3>
+                <div class="price-tag">$699.00</div>
+                <button class="btn-add" onclick="addToCart('iPhone 13')">Comprar Ahora</button>
+            </div>
+            <div class="product-card reveal-rotate">
+                <div class="card-glow"></div>
+                <img src="https://images.unsplash.com/photo-1591337676887-a217a6970a8a?q=80&w=400" alt="iPhone SE">
+                <h3>iPhone SE (2022)</h3>
+                <div class="price-tag">$429.00</div>
+                <button class="btn-add" onclick="addToCart('iPhone SE')">Comprar Ahora</button>
+            </div>
+        </div>
+
+        <div class="brand-header reveal-left" id="samsung">
+            <h2>Samsung <span>Galaxy</span></h2>
+            <img src="https://img.icons8.com/color/48/ffffff/samsung.png" alt="Samsung Logo">
+        </div>
+
+        <div class="product-grid">
+            <div class="product-card reveal-rotate">
+                <div class="card-glow"></div>
+                <img src="https://images.unsplash.com/photo-1707151016250-7080a762b78b?q=80&w=400" alt="S24 Ultra">
+                <h3>Galaxy S24 Ultra</h3>
+                <div class="price-tag">$1,299.00</div>
+                <button class="btn-add" onclick="addToCart('S24 Ultra')">Comprar Ahora</button>
+            </div>
+            <div class="product-card reveal-rotate">
+                <div class="card-glow"></div>
+                <img src="https://images.unsplash.com/photo-1678911820864-e2c567c655d7?q=80&w=400" alt="S23 Ultra">
+                <h3>Galaxy S23 Ultra</h3>
+                <div class="price-tag">$1,099.00</div>
+                <button class="btn-add" onclick="addToCart('S23 Ultra')">Comprar Ahora</button>
+            </div>
+            <div class="product-card reveal-rotate">
+                <div class="card-glow"></div>
+                <img src="https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?q=80&w=400" alt="Z Fold 5">
+                <h3>Galaxy Z Fold 5</h3>
+                <div class="price-tag">$1,799.00</div>
+                <button class="btn-add" onclick="addToCart('Z Fold 5')">Comprar Ahora</button>
+            </div>
+            <div class="product-card reveal-rotate">
+                <div class="card-glow"></div>
+                <img src="https://images.unsplash.com/photo-1595941069915-4ebc5197c14a?q=80&w=400" alt="Z Flip 5">
+                <h3>Galaxy Z Flip 5</h3>
+                <div class="price-tag">$999.00</div>
+                <button class="btn-add" onclick="addToCart('Z Flip 5')">Comprar Ahora</button>
+            </div>
+            <div class="product-card reveal-rotate">
+                <div class="card-glow"></div>
+                <img src="https://images.unsplash.com/photo-1635332612053-1284d7285517?q=80&w=400" alt="A54">
+                <h3>Galaxy A54 5G</h3>
+                <div class="price-tag">$449.00</div>
+                <button class="btn-add" onclick="addToCart('A54')">Comprar Ahora</button>
+            </div>
+        </div>
+
+        <div class="brand-header reveal-left" id="xiaomi">
+            <h2>Xiaomi <span>Series</span></h2>
+            <img src="https://img.icons8.com/color/48/ffffff/xiaomi.png" alt="Xiaomi Logo">
+        </div>
+
+        <div class="product-grid">
+            <div class="product-card reveal-rotate">
+                <div class="card-glow"></div>
+                <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?q=80&w=400" alt="Xiaomi 14 Ultra">
+                <h3>Xiaomi 14 Ultra</h3>
+                <div class="price-tag">$1,499.00</div>
+                <button class="btn-add" onclick="addToCart('Xiaomi 14 Ultra')">Comprar Ahora</button>
+            </div>
+            <div class="product-card reveal-rotate">
+                <div class="card-glow"></div>
+                <img src="https://images.unsplash.com/photo-1612444533730-ee65decff559?q=80&w=400" alt="Redmi Note 13">
+                <h3>Redmi Note 13 Pro+</h3>
+                <div class="price-tag">$399.00</div>
+                <button class="btn-add" onclick="addToCart('Redmi Note 13')">Comprar Ahora</button>
+            </div>
+            <div class="product-card reveal-rotate">
+                <div class="card-glow"></div>
+                <img src="https://images.unsplash.com/photo-1525598912003-663126343e1f?q=80&w=400" alt="Poco F5">
+                <h3>Poco F5 Pro</h3>
+                <div class="price-tag">$499.00</div>
+                <button class="btn-add" onclick="addToCart('Poco F5')">Comprar Ahora</button>
+            </div>
+            <div class="product-card reveal-rotate">
+                <div class="card-glow"></div>
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=400" alt="Xiaomi 13T">
+                <h3>Xiaomi 13T Pro</h3>
+                <div class="price-tag">$649.00</div>
+                <button class="btn-add" onclick="addToCart('Xiaomi 13T')">Comprar Ahora</button>
+            </div>
+            <div class="product-card reveal-rotate">
+                <div class="card-glow"></div>
+                <img src="https://images.unsplash.com/photo-1556656793-062ff987b50d?q=80&w=400" alt="Redmi 12">
+                <h3>Redmi 12</h3>
+                <div class="price-tag">$179.00</div>
+                <button class="btn-add" onclick="addToCart('Redmi 12')">Comprar Ahora</button>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="footer-logo">LITO<span>CELL</span></div>
+        <p>The New Standard of Mobile Luxury.</p>
+        <p class="copy">&copy; 2026 Litocell. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
